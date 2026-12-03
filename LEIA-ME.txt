@@ -1,0 +1,35 @@
+MEU BOLSO 2.0 — PACOTE INICIAL
+
+CONTEÚDO
+- index.html: aplicativo completo (HTML, CSS e JavaScript)
+- manifest.webmanifest + sw.js: instalação como PWA e cache offline
+- icons/: ícones da aplicação
+- android/: projeto Android nativo simples usando WebView, pronto para abrir no Android Studio e compilar após sincronizar o Gradle.
+
+COMO TESTAR NO CELULAR
+1. Extraia a pasta meu_bolso_2_0.
+2. Abra index.html no Acode para visualizar a interface. Para instalar como PWA, o app precisa ser publicado em uma hospedagem HTTPS; abrir como arquivo local não ativa o service worker.
+3. Depois de publicar a pasta em um host HTTPS, abra o endereço no Chrome do Android e use o menu > Instalar app / Adicionar à tela inicial.
+
+COMO GERAR APK (PRECISA DE ANDROID STUDIO EM UM COMPUTADOR)
+1. Abra a pasta android no Android Studio.
+2. Aguarde o Gradle sincronizar e instalar os componentes Android solicitados.
+3. Use Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. Para distribuição, use Build > Generate Signed Bundle / APK e crie/guarde sua chave de assinatura em local seguro.
+
+LIMITAÇÃO DESTE PACOTE
+O ambiente usado para montar os arquivos não possui Android SDK nem Gradle, então não foi possível compilar, assinar ou testar um APK nesta sessão. O projeto Android-fonte está incluído, mas não é um APK pronto para instalar. Não compartilhe a chave de assinatura nem o backup financeiro.
+
+FUNCIONALIDADES IMPLEMENTADAS
+- Dashboard mensal com saldo estimado, receitas, despesas pagas e fatura aberta.
+- Lançamentos de receita e despesa, pesquisa, filtro e exclusão.
+- Cartão com compras parceladas, fatura mensal, limite e registro de pagamento sem dupla contagem no saldo.
+- Metas e aportes.
+- Ativos, investimentos, dívidas e patrimônio líquido.
+- Relatório mensal, categorias e projeção linear simples.
+- Tema escuro, layout responsivo, navegação inferior no celular.
+- Backup JSON, restauração validada e exportação CSV com proteção básica contra fórmula.
+- Armazenamento local no dispositivo e suporte PWA offline após primeira instalação/cache.
+
+IMPORTANTE
+Os dados ficam no armazenamento local do navegador/WebView deste dispositivo. Não há conta, nuvem ou sincronização entre aparelhos. O campo de recorrência marca um lançamento como recorrente, mas a geração automática de novos lançamentos ainda não está ativada. A projeção é uma estimativa simples, não aconselhamento financeiro. Faça backup antes de atualizar ou trocar de aparelho.
