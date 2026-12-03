@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "Meu Bolso",
   "short_name": "Meu Bolso",
   "description": "Organização financeira pessoal",
@@ -7,5 +8,13 @@
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#0f172a",
-  "orientation": "portrait"
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
